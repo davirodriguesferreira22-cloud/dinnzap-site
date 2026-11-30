@@ -127,6 +127,26 @@ p{margin:0}
 .bk1 img{width:40px;height:40px;object-fit:contain}
 .bk1:hover{transform:translateY(-4px) scale(1.06)}
 @media(max-width:860px){.wmz{left:-6px;width:120px;bottom:20px}.wbub{left:4px;bottom:140px;font-size:13px}.dmeta{width:130px;left:-10px}}
+/* CTAs de venda */
+.ctaw{display:flex;flex-direction:column;align-items:center;gap:10px}.ctaw.left{align-items:flex-start}
+.cta.buy{position:relative;overflow:hidden;background:linear-gradient(90deg,#34D399,#10b981);color:#062a1b;border:0;padding:17px 30px;font-size:16.5px;font-weight:800;box-shadow:0 14px 34px -10px rgba(52,211,153,.85),inset 0 1px 0 rgba(255,255,255,.5);animation:ctapulse 2.6s ease-in-out infinite;white-space:normal;text-align:center}
+.cta.buy.big{padding:20px 38px;font-size:18px}
+.cta.buy::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-120%);animation:tshine 2.8s ease-in-out infinite}
+.cta.buy:hover{background:linear-gradient(90deg,#4ee0a5,#34D399);color:#062a1b;transform:translateY(-3px) scale(1.03);box-shadow:0 20px 44px -10px rgba(52,211,153,.95)}
+.cta.buy i{font-weight:800}
+@keyframes ctapulse{0%,100%{box-shadow:0 14px 34px -10px rgba(52,211,153,.85),0 0 0 0 rgba(52,211,153,.55)}50%{box-shadow:0 14px 34px -10px rgba(52,211,153,.85),0 0 0 12px rgba(52,211,153,0)}}
+@keyframes tshine{60%,100%{transform:translateX(120%)}}
+.cta-note{font-size:13px;color:var(--mute)}.s4 .cta-note{color:#55625a}
+.navbuy{background:var(--seta)!important;border-color:var(--seta)!important;color:#062a1b!important}
+.mmbuy{background:var(--seta);color:#062a1b!important;font-weight:800!important;text-align:center}
+.plan.flash{animation:rot 4s linear infinite,flash 1.4s ease-out 1}
+.plan:not(.hot).flash{animation:flash 1.4s ease-out 1}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(52,211,153,.9)}100%{box-shadow:0 0 0 30px rgba(52,211,153,0)}}
+.mbar{display:none}
+@media(max-width:760px){.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 18px;border-radius:20px;background:rgba(18,42,30,.92);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 40px -12px rgba(0,0,0,.6);text-decoration:none;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.9,.3,1.2)}
+.mbar.show{transform:none}.mbar span{font-size:12px;color:var(--mute);line-height:1.25}.mbar b{color:#fff;font-size:16px}
+.mbar em{font-style:normal;font-weight:800;background:linear-gradient(90deg,#34D399,#10b981);color:#062a1b;padding:13px 18px;border-radius:14px;white-space:nowrap;box-shadow:0 8px 20px -6px rgba(52,211,153,.8)}
+.cta.buy{padding:16px 22px;font-size:15.5px}.ctaw.left{align-items:stretch}.ctaw.left .cta-note{text-align:center}}
 /* divisão das seções: cartões empilhados */
 .s2,.s3,.s4,.s5,.s6,.s7,.final{position:relative;border-radius:44px 44px 0 0;margin-top:-44px;box-shadow:0 -28px 60px -24px rgba(0,0,0,.45)}
 .s2,.s6,.final{background:#1F3A2C}
@@ -329,9 +349,9 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
 <div class="nav-w"><nav class="nav" id="nav" aria-label="Principal">
   <a class="logo" href="#topo"><img src="https://dinn-zap.vercel.app/logo.svg" width="32" height="32" alt=""><span>Dinn<b>Zap</b></span></a>
   <div class="links"><a href="#como">Como funciona</a><a href="#pedir">O que pedir</a><a href="#recursos">Funcionalidades</a><a href="#computador">No computador</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a></div>
-  <a class="cta solid" href="https://dinn-zap.vercel.app/login">Começar agora <i>→</i></a>
+  <a class="cta solid navbuy" href="#planos">Comprar agora <i>→</i></a>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <div class="mm" id="mm"><a href="#como">Como funciona</a><a href="#pedir">O que pedir</a><a href="#recursos">Funcionalidades</a><a href="#computador">No computador</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a><a href="https://dinn-zap.vercel.app/login">Começar agora →</a></div>
+  <div class="mm" id="mm"><a href="#como">Como funciona</a><a href="#pedir">O que pedir</a><a href="#recursos">Funcionalidades</a><a href="#computador">No computador</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a><a href="#planos" class="mmbuy">Comprar agora →</a></div>
 </nav></div>
 
 <header class="hero" id="topo">
@@ -341,7 +361,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
     <span class="badge"><span class="dot"></span>Assistente financeiro no seu bolso</span>
     <h1 data-split>Seu dinheiro rende mais. É só mandar uma mensagem.</h1>
     <p class="lead rv">Fale ou digite o gasto. O DinnZap lança, organiza por categoria e mostra tudo no computador e no celular.</p>
-    <a class="cta solid rv" href="https://dinn-zap.vercel.app/login">Começar agora <i>→</i></a>
+    <div class="rv ctaw"><a class="cta buy" href="#planos">Garantir meu DinnZap <i>→</i></a><span class="cta-note">A partir de R$ 9,90/mês · Cancele quando quiser</span></div>
   </div>
   <div class="hstage">
     <div class="toast2"><span class="ti">✓</span><div><b>R$ 62,00 em Saúde</b><small>Lançado agora · Nubank</small></div></div>
@@ -364,7 +384,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
 <section class="s2" id="como"><div class="wrap">
   <div class="center rv"><span class="sec-tag">Como funciona</span><h2 data-split>Perdeu a conta de onde foi parar o dinheiro?</h2>
     <p class="lead" style="margin-top:16px">Mande uma mensagem e veja tudo organizado no computador: saldos, contas, faturas e para onde o dinheiro foi.</p>
-    <a class="cta" style="margin-top:22px" href="https://dinn-zap.vercel.app/login">Começar agora <i>→</i></a></div>
+    <div class="ctaw" style="margin-top:24px"><a class="cta buy" href="#planos">Quero organizar meu dinheiro <i>→</i></a><span class="cta-note">A partir de R$ 9,90/mês · Cancele quando quiser</span></div></div>
   <div class="banks rv"><p>Cadastre contas e cartões de qualquer banco</p><div class="bmq"><div class="btrack"><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/nubank.svg" alt="Nubank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/itau.svg" alt="Itaú" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/inter.svg" alt="Inter" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/bradesco.svg" alt="Bradesco" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/caixa.svg" alt="Caixa" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/bb.svg" alt="Banco do Brasil" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/santander.svg" alt="Santander" loading="lazy"></span><span class="bk1 dark"><img src="https://dinn-zap.vercel.app/bancos/c6.svg" alt="C6 Bank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/btg.svg" alt="BTG Pactual" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/picpay.svg" alt="PicPay" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/mercadopago.svg" alt="Mercado Pago" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/pagbank.svg" alt="PagBank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/sicredi.svg" alt="Sicredi" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/nubank.svg" alt="Nubank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/itau.svg" alt="Itaú" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/inter.svg" alt="Inter" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/bradesco.svg" alt="Bradesco" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/caixa.svg" alt="Caixa" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/bb.svg" alt="Banco do Brasil" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/santander.svg" alt="Santander" loading="lazy"></span><span class="bk1 dark"><img src="https://dinn-zap.vercel.app/bancos/c6.svg" alt="C6 Bank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/btg.svg" alt="BTG Pactual" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/picpay.svg" alt="PicPay" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/mercadopago.svg" alt="Mercado Pago" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/pagbank.svg" alt="PagBank" loading="lazy"></span><span class="bk1"><img src="https://dinn-zap.vercel.app/bancos/sicredi.svg" alt="Sicredi" loading="lazy"></span></div></div></div>
   <div class="persp"><div class="dash" id="dash"><div class="app">
     <div class="side"><div class="lg"><svg width="24" height="24"><use href="#lg"/></svg>DinnZap</div><div class="nb">+ Novo lançamento</div>
@@ -393,7 +413,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
       <div class="ev"><time>18:10</time><i></i><div><b>Sobrou um pouco: R$ 50 vão pra meta Casa.</b><p class="lead" style="font-size:14px">O app mostra se você está no ritmo.</p></div></div>
       <div class="ev"><time>22:00</time><i></i><div><b>Antes de dormir, você sabe quanto sobrou.</b><p class="lead" style="font-size:14px">Saldo, gastos do dia e previsão do mês.</p></div></div>
     </div>
-    <a class="cta" style="margin-top:20px" href="https://dinn-zap.vercel.app/login">Começar agora <i>→</i></a></div>
+    <div class="ctaw left" style="margin-top:22px"><a class="cta buy" href="#planos">Começar agora por R$ 9,90/mês <i>→</i></a></div></div>
   <div class="dvis">
     <div class="mini"><div class="scr"><div class="isl" style="width:70px;height:18px"></div>
       <div class="mtop">Boa noite, Mariana<br><span style="opacity:.75">Saldo total</span><div class="bal">R$ 16.302,26</div></div>
@@ -418,6 +438,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
       <div class="stp"><b class="n">2</b><div><b>O DinnZap organiza</b><p>Valor, categoria e conta já entram no lugar certo.</p></div></div>
       <div class="stp"><b class="n">3</b><div><b>Veja tudo no app</b><p>No celular ou no computador, com gráficos e relatórios.</p></div></div>
     </div>
+    <div class="ctaw left" style="margin-top:24px"><a class="cta buy" href="#planos">Garantir meu acesso <i>→</i></a><span class="cta-note">Comece hoje e organize o mês inteiro</span></div>
     <p style="margin-top:16px;font-size:13px;color:#55625a">Voz e texto já funcionam no app · pelo WhatsApp <span class="soon">em breve</span></p>
   </div>
   <div class="rv lwrap"><img class="wmz" src="https://dinn-zap.vercel.app/mascote/whatsapp.webp" alt="Mascote do DinnZap mandando mensagem" width="445" height="440" loading="lazy"><span class="hi wbub">Manda aí! <b>💬</b></span><div class="lph"><div class="scr"><div class="isl"></div>
@@ -446,12 +467,13 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
       <div class="cbars" id="cbars"><div><i data-h="34"></i>Moradia</div><div><i data-h="31"></i>Comida</div><div><i data-h="19"></i>Outros</div><div><i data-h="90"></i>Sobrou</div></div>
     </div></div><h3>Tudo resolvido numa mensagem.</h3><p>Pergunte quanto gastou, quanto sobrou ou como está a meta. A resposta chega na hora.</p></div>
   </div>
+  <div class="ctaw rv" style="margin-top:40px"><a class="cta buy" href="#planos">Ver planos e garantir o meu <i>→</i></a><span class="cta-note">A partir de R$ 9,90/mês · Cancele quando quiser</span></div>
 </div></section>
 
 <section class="s6" id="computador"><div class="wrap"><div class="bigs rv">
   <div><span class="sec-tag">No computador</span><h2 data-split>Quer ver tudo em tela grande? Abra o DinnZap no computador.</h2>
     <p class="lead" style="margin-top:16px">O mesmo app no celular e no notebook. Menu lateral, relatórios de qualquer período e planilha CSV pra baixar.</p>
-    <a class="cta solid" style="margin-top:22px" href="https://dinn-zap.vercel.app/login">Abrir no computador <i>→</i></a></div>
+    <div class="ctaw left" style="margin-top:24px"><a class="cta buy" href="#planos">Garantir por R$ 9,90/mês <i>→</i></a></div></div>
   <div class="lap"><div class="lid"><div class="app">
     <div class="side"><div class="lg"><svg width="18" height="18"><use href="#lg"/></svg>DinnZap</div><span>Início</span><span>Lançamentos</span><span class="a">Relatórios</span><span>Metas</span></div>
     <div class="main"><b style="font-size:13px">Relatórios · Este mês</b>
@@ -468,12 +490,12 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
       <span class="old">R$ 14,90/mês</span><div class="price" data-price="9.90">R$ 9,90<small>/mês</small></div><div class="offs"><span class="off">-34% no anual</span><span class="off sv">Economize R$ 60 por ano</span></div>
       <p class="sub">R$ 118,80 à vista ou 12x de R$ 12,65 no cartão</p>
       <ul><li>Lançamentos ilimitados</li><li>Contas, cartões e faturas sem limite</li><li>Metas, dívidas e contas a receber</li><li>Relatórios completos do ano</li></ul>
-      <a class="cta" href="https://dinn-zap.vercel.app/login">Assinar o Pro <i>→</i></a></div>
+      <a class="cta" href="https://lastlink.com/p/CE32C2959/checkout-payment/" rel="noopener">Assinar o Pro agora <i>→</i></a></div>
     <div class="plan rv"><div class="ptop"><h3>Premium</h3></div><p class="sub">Pra quem gosta de ir além</p>
       <span class="old">R$ 29,90/mês</span><div class="price" data-price="19.90">R$ 19,90<small>/mês</small></div><div class="offs"><span class="off">-33% no anual</span><span class="off sv">Economize R$ 120 por ano</span></div>
       <p class="sub">R$ 238,80 à vista ou 12x de R$ 25,43 no cartão</p>
       <ul><li>Tudo do Pro</li><li>Conta compartilhada com mais 1 pessoa</li><li>Assistente com análises e dicas de economia</li><li>Acesso antecipado a novidades</li></ul>
-      <a class="cta" href="https://dinn-zap.vercel.app/login">Assinar o Premium <i>→</i></a></div>
+      <a class="cta" href="https://lastlink.com/p/C7D9D967B/checkout-payment/" rel="noopener">Assinar o Premium agora <i>→</i></a></div>
   </div>
   <div class="trustp"><span><svg width="16" height="16"><use href="#ic"/></svg>Pix ou cartão</span><span><svg width="16" height="16"><use href="#ic"/></svg>Até 12x no cartão</span><span><svg width="16" height="16"><use href="#ic"/></svg>Plano liberado na hora</span><span><svg width="16" height="16"><use href="#ic"/></svg>Cancele quando quiser</span></div>
   <p class="payinfo">Pagamento anual: à vista no Pix ou cartão, ou em até 12x no cartão (com juros da operadora). Cancele a renovação quando quiser. No pagamento, use o mesmo e-mail da sua conta DinnZap: é por ele que o plano é liberado.</p>
@@ -494,8 +516,9 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
   <div class="mz"><span class="hi">Te espero lá! <b>👋</b></span><img src="https://dinn-zap.vercel.app/mascote/dinn-nuvem.webp" alt="Mascote do DinnZap" width="360" height="300" loading="lazy" decoding="async"></div>
   <h2 data-split>Sua próxima mensagem pode organizar o seu mês.</h2>
   <p class="lead">Contas, cartões, metas e relatórios. Tudo num só lugar.</p>
-  <a class="cta solid" href="https://dinn-zap.vercel.app/login">Começar agora <i>→</i></a>
+  <div class="ctaw"><a class="cta buy big" href="#planos">Garantir meu DinnZap agora <i>→</i></a><span class="cta-note">A partir de R$ 9,90/mês · Cancele quando quiser</span></div>
 </section>
+<a class="mbar" id="mbar" href="#planos"><span>Plano Pro<br><b>R$ 9,90/mês</b></span><em>Garantir agora →</em></a>
 <footer><div class="wrap"><a class="logo" href="#topo" style="font-size:16px"><img src="https://dinn-zap.vercel.app/logo.svg" width="26" height="26" alt=""><span>Dinn<b>Zap</b></span></a><span>© 2026 DinnZap · finanças pessoais</span><div class="fl"><a href="https://dinn-zap.vercel.app/login">Entrar</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a></div></div></footer>
 
 <script>
@@ -576,6 +599,17 @@ $$('.plan').forEach(p=>{p.addEventListener('pointermove',e=>{const r=p.getBoundi
 const pio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target.querySelector('[data-price]'),t=+el.dataset.price,sm=el.querySelector('small').outerHTML,s0=performance.now();
  const st=n=>{const k=Math.min((n-s0)/1200,1),v=t*(1-Math.pow(1-k,3));el.innerHTML='R$ '+v.toFixed(2).replace('.',',')+sm;if(k<1)requestAnimationFrame(st)};if(!RM)requestAnimationFrame(st);pio.unobserve(e.target)}),{threshold:.4});
 $$('.plan').forEach(p=>pio.observe(p));
+/* CTAs: rolagem suave até os planos + destaque */
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const goPlans=()=>{const el=$('#planos .plans')||$('#planos'),to=el.getBoundingClientRect().top+scrollY-100,from=scrollY,d=Math.min(1400,Math.max(600,Math.abs(to-from)*.35)),s0=performance.now();
+ const flash=()=>$$('.plan').forEach((p,i)=>setTimeout(()=>{p.classList.remove('flash');void p.offsetWidth;p.classList.add('flash');setTimeout(()=>p.classList.remove('flash'),1500)},i*180));
+ if(RM){scrollTo(0,to);flash();return}
+ document.documentElement.style.scrollBehavior='auto';
+ const st=n=>{const k=Math.min((n-s0)/d,1);scrollTo(0,from+(to-from)*ease(k));if(k<1)requestAnimationFrame(st);else{document.documentElement.style.scrollBehavior='';flash()}};requestAnimationFrame(st)};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#planos"]');if(!a)return;e.preventDefault();mm.classList.remove('open');goPlans();history.replaceState(null,'','#planos')});
+const mbar=$('#mbar'),pl=$('#planos');
+const mb=()=>{const r=pl.getBoundingClientRect();mbar.classList.toggle('show',scrollY>innerHeight*.8&&!(r.top<innerHeight&&r.bottom>0))};
+addEventListener('scroll',mb,{passive:true});mb();
 /* moedas */
 const fin=$('#final');if(!RM)for(let i=0;i<14;i++){const c=document.createElement('span');c.className='coin';c.textContent='$';c.style.left=Math.random()*96+'%';c.style.animationDuration=5+Math.random()*5+'s';c.style.animationDelay=-Math.random()*8+'s';fin.appendChild(c)}
 }
