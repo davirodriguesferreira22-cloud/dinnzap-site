@@ -7,7 +7,7 @@
 <meta name="description" content="Seu dinheiro organizado numa mensagem. O DinnZap lança, organiza e mostra tudo no computador e no celular.">
 <meta name="theme-color" content="#1F3A2C">
 <link rel="icon" href="https://dinn-zap.vercel.app/mascote/icone.webp"><link rel="preconnect" href="https://dinn-zap.vercel.app"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: assistente financeiro calmo e direto — "é só mandar uma mensagem".
    IDEA: a conversa que organiza o dinheiro; a página rola como uma história de um dia.
@@ -127,6 +127,55 @@ p{margin:0}
 .bk1 img{width:40px;height:40px;object-fit:contain}
 .bk1:hover{transform:translateY(-4px) scale(1.06)}
 @media(max-width:860px){.wmz{left:-6px;width:120px;bottom:20px}.wbub{left:4px;bottom:140px;font-size:13px}.dmeta{width:130px;left:-10px}}
+/* réplica do app no notebook */
+.apwrap{position:relative;overflow:hidden;border-radius:10px;background:#F3F4F1}
+.ap{position:absolute;left:0;top:0;width:1180px;height:720px;transform-origin:0 0;display:grid;grid-template-columns:248px minmax(0,1fr);font-family:"Inter",system-ui,sans-serif;color:#14181a;background:#F3F4F1;letter-spacing:0}
+.ap *{letter-spacing:0}
+.ap-side{background:#1E3A2A;color:#e5eee8;padding:22px 14px 16px;display:flex;flex-direction:column;gap:4px}
+.ap-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#fff;padding:0 8px;margin-bottom:18px}.ap-logo img{border-radius:6px}
+.ap-new{background:#fff;color:#14181a;border-radius:99px;padding:12px;text-align:center;font-weight:700;font-size:14.5px;margin-bottom:12px}
+.ap-side nav{display:grid;gap:2px}
+.ap-ni{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:10px;font-size:15px;color:#dbe7df}.ap-ni em{margin-left:auto;font-style:normal;opacity:.6}
+.ap-ni.act{background:rgba(255,255,255,.13);color:#fff;font-weight:600}
+.ap-help{margin-top:auto;display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:14px;padding:10px 12px;font-size:13px}.ap-help small,.ap-user small{display:block;opacity:.65;font-size:11.5px}
+.ap-user{display:flex;gap:10px;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 12px;font-size:13.5px;margin-top:10px}
+.ap-user i{width:36px;height:36px;border-radius:50%;background:#2e7d4f;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px}
+.ap-main{position:relative;padding:0 40px;overflow:hidden}
+.ap-head{background:radial-gradient(130% 120% at 85% -10%,#3fa46a 0,#2e7d4f 28%,#1e3a2a 62%,#10201a 100%);border-radius:0 0 32px 32px;color:#fff;padding:22px 34px 70px;margin:0 0 0}
+.ap-hi{display:flex;align-items:center;gap:12px}.ap-hi i{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;font-style:normal;font-weight:700}
+.ap-hi small{display:block;opacity:.7;font-size:12.5px}.ap-hi b{font-size:17px}
+.ap-ic{margin-left:auto;display:flex;gap:10px}.ap-ic u{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);display:block}
+.ap-lb{display:block;margin-top:20px;opacity:.72;font-size:13.5px}
+.ap-bal{font-size:46px;font-weight:800;letter-spacing:-.03em;line-height:1.1}.ap-bal span{opacity:.45}
+.ap-pills{display:flex;gap:8px;margin-top:12px}.ap-pills span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.12);border-radius:99px;padding:6px 12px;font-size:12.5px}
+.ap-cc{display:flex;justify-content:space-between;margin-top:26px;font-size:16px}.ap-cc span{font-size:13.5px;font-weight:600}
+.ap-cards{display:flex;gap:14px;margin:-52px 0 0 34px;position:relative}
+.ap-card{width:200px;height:122px;border-radius:18px;color:#fff;padding:12px 14px;display:flex;flex-direction:column;box-shadow:0 14px 24px -12px rgba(0,0,0,.45)}
+.ap-card .t{display:flex;justify-content:space-between;align-items:center;margin-bottom:auto}.ap-card .t img{width:28px;height:28px;border-radius:50%;background:#fff;object-fit:contain}
+.ap-card .t em{font-style:normal;font-size:11px;font-weight:700;background:rgba(255,255,255,.2);padding:3px 9px;border-radius:99px}
+.ap-card small{font-size:11.5px;opacity:.85}.ap-card b{font-size:19px;font-weight:800}
+.ap-card .f{display:flex;justify-content:space-between;font-size:11px;opacity:.85;margin-top:3px}
+.ap-card.nu{background:linear-gradient(140deg,#9b4dff,#6a1bc4)}.ap-card.it{background:linear-gradient(140deg,#ff8a2a,#e85d00)}.ap-card.c6{background:linear-gradient(140deg,#3a3f3d,#121514)}.ap-card.c6 .t img{background:#121212}
+.ap-add{width:120px;height:122px;border:1.5px dashed #c7cec8;border-radius:18px;background:#fff;display:grid;place-content:center;justify-items:center;gap:6px;color:#55625a;font-size:13px;font-weight:600}
+.ap-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:22px 0 0 34px}
+.ap-steps{background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.ap-sh{display:flex;gap:10px;align-items:center}.ap-sh small{display:block;color:#6b776f;font-size:12px}.ap-sh b{font-size:15px}
+.ap-rk{width:32px;height:32px;border-radius:50%;background:#e9f5ee;display:grid;place-items:center;font-size:15px}
+.ap-prog{height:7px;background:#e8ebe7;border-radius:99px;margin:12px 0 4px}.ap-prog i{display:block;height:100%;width:80%;border-radius:99px;background:#2e7d4f}
+.ap-st{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #eef0ec;font-size:13.5px}.ap-st:first-of-type{border:0}
+.ap-st b{width:24px;height:24px;border-radius:50%;border:1px solid #d5dbd6;display:grid;place-items:center;font-size:11.5px;color:#6b776f;flex:none}
+.ap-st.ok b{background:#2e7d4f;border-color:#2e7d4f;color:#fff}.ap-st.ok span{text-decoration:line-through;color:#8a958e}
+.ap-st em{margin-left:auto;font-style:normal;font-weight:700;color:#2e7d4f;font-size:13px}.ap-st.ok em{color:#8a958e;font-weight:500}
+.ap-col{display:grid;gap:12px;align-content:start}
+.ap-voice{background:linear-gradient(160deg,#1e3a2a,#2b5a3e);border-radius:20px;color:#fff;padding:16px 18px;text-align:center}
+.ap-vh{display:flex;gap:10px;align-items:center;text-align:left}.ap-vh small{display:block;opacity:.75;font-size:12px}.ap-vh b{font-size:15px}.ap-vh img{border-radius:7px}
+.ap-mic{width:64px;height:64px;border-radius:50%;background:#34D399;margin:14px auto 8px;display:grid;place-items:center;animation:ping2 2s infinite}
+@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 14px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.ap-tf{display:block;font-size:13.5px}.ap-pd{display:block;opacity:.7;font-size:12px;margin-top:6px}
+.ap-last{background:#fff;border-radius:16px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px}.ap-last small{display:block;color:#6b776f;font-size:12px}
+.ap-last span{width:28px;height:28px;border-radius:50%;background:#e9f5ee;color:#2e7d4f;display:grid;place-items:center;font-weight:800}
+.ap-ajuda{position:absolute;right:30px;top:24px;width:76px;background:#1e3a2a;border:2px solid #34D399;border-radius:16px;padding:6px 4px 4px;text-align:center;color:#a7f3d0;font-size:10px;font-weight:800;letter-spacing:.1em;box-shadow:0 10px 20px -8px rgba(0,0,0,.5);animation:bob 3.6s ease-in-out infinite}
+.ap-ajuda img{width:56px;height:56px;margin:0 auto}
 /* CTAs de venda */
 .ctaw{display:flex;flex-direction:column;align-items:center;gap:10px}.ctaw.left{align-items:flex-start}
 .cta.buy{position:relative;overflow:hidden;background:linear-gradient(90deg,#34D399,#10b981);color:#062a1b;border:0;padding:17px 30px;font-size:16.5px;font-weight:800;box-shadow:0 14px 34px -10px rgba(52,211,153,.85),inset 0 1px 0 rgba(255,255,255,.5);animation:ctapulse 2.6s ease-in-out infinite;white-space:normal;text-align:center}
@@ -474,12 +523,38 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .fl{
   <div><span class="sec-tag">No computador</span><h2 data-split>Quer ver tudo em tela grande? Abra o DinnZap no computador.</h2>
     <p class="lead" style="margin-top:16px">O mesmo app no celular e no notebook. Menu lateral, relatórios de qualquer período e planilha CSV pra baixar.</p>
     <div class="ctaw left" style="margin-top:24px"><a class="cta buy" href="#planos">Garantir por R$ 9,90/mês <i>→</i></a></div></div>
-  <div class="lap"><div class="lid"><div class="app">
-    <div class="side"><div class="lg"><svg width="18" height="18"><use href="#lg"/></svg>DinnZap</div><span>Início</span><span>Lançamentos</span><span class="a">Relatórios</span><span>Metas</span></div>
-    <div class="main"><b style="font-size:13px">Relatórios · Este mês</b>
-      <div class="kp"><div class="k"><small>Sobrou</small><b>R$ 2.704</b></div><div class="k"><small>Economia</small><b style="color:#059669">90,1%</b></div><div class="k"><small>Receitas</small><b>R$ 3.000</b></div><div class="k"><small>Despesas</small><b style="color:#d9503f">R$ 296</b></div></div>
-      <div class="pn" style="padding:10px"><b>Gastos dia a dia</b><div class="cols" id="rep" style="height:90px"></div></div></div>
-  </div></div><div class="base"></div></div>
+  <div class="lap"><div class="lid"><div class="apwrap" id="apwrap"><div class="ap" id="ap">
+    <aside class="ap-side">
+      <div class="ap-logo"><img src="https://dinn-zap.vercel.app/logo.svg" width="26" height="26" alt="">DinnZap</div>
+      <div class="ap-new">+ Novo lançamento</div>
+      <nav><span class="ap-ni act"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Início<em></em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg>Lançamentos<em></em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M16 13h2M3 10h18"/></svg>Meu dinheiro<em>›</em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg>Planejamento<em>›</em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Relatórios<em></em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Ajuda<em></em></span><span class="ap-ni"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>Configurações<em></em></span></nav>
+      <div class="ap-help"><img src="https://dinn-zap.vercel.app/mascote/dinn-ajuda.webp" alt="" width="40" height="40"><div><b>Ajuda do DinnZap</b><small>Tire suas dúvidas</small></div></div>
+      <div class="ap-user"><i>MS</i><div><b>Mariana Souza</b><small>mariana@email.com</small></div></div>
+    </aside>
+    <main class="ap-main">
+      <header class="ap-head">
+        <div class="ap-hi"><i>M</i><div><small>Boa tarde</small><b>Olá, Mariana!</b></div><span class="ap-ic"><u></u><u></u><u></u></span></div>
+        <small class="ap-lb">Saldo atual</small>
+        <div class="ap-bal">R$ 4.870<span>,00</span></div>
+        <div class="ap-pills"><span>↙ Entrou <b>R$ 7.400,00</b></span><span>↗ Saiu <b>R$ 2.530,00</b></span><span>Previsto até 31/12: <b>R$ 3.950,00</b></span></div>
+        <div class="ap-cc"><b>Contas e cartões</b><span>Adicionar +</span></div>
+      </header>
+      <div class="ap-cards">
+        <div class="ap-card nu"><div class="t"><img src="https://dinn-zap.vercel.app/bancos/nubank.svg" alt=""><em>Conta corrente</em></div><small>Saldo</small><b>R$ 3.250,00</b><div class="f"><span>Nubank</span><span>conta</span></div></div>
+        <div class="ap-card it"><div class="t"><img src="https://dinn-zap.vercel.app/bancos/itau.svg" alt=""><em>Conta corrente</em></div><small>Saldo</small><b>R$ 1.620,00</b><div class="f"><span>Itaú</span><span>conta</span></div></div>
+        <div class="ap-card c6"><div class="t"><img src="https://dinn-zap.vercel.app/bancos/c6.svg" alt=""><em>Crédito</em></div><small>Fatura atual</small><b>R$ 1.180,00</b><div class="f"><span>Disp. R$ 4.200,00</span><span>vence 10/12</span></div></div>
+        <div class="ap-add"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg>Cartões</div>
+      </div>
+      <div class="ap-row">
+        <section class="ap-steps"><div class="ap-sh"><span class="ap-rk">🚀</span><div><b>Primeiros passos</b><small>4 de 5 · leva poucos minutos</small></div></div><div class="ap-prog"><i></i></div><div class="ap-st ok"><b>✓</b><span>Cadastre suas contas</span><em>Feito</em></div><div class="ap-st ok"><b>✓</b><span>Registre um lançamento</span><em>Feito</em></div><div class="ap-st ok"><b>✓</b><span>Defina limites de gastos</span><em>Feito</em></div><div class="ap-st ok"><b>✓</b><span>Crie uma meta</span><em>Feito</em></div><div class="ap-st"><b>5</b><span>Conecte o WhatsApp</span><em>Ver ›</em></div></section>
+        <div class="ap-col">
+          <section class="ap-voice"><div class="ap-vh"><img src="https://dinn-zap.vercel.app/logo.svg" width="30" height="30" alt=""><div><b>Lançar por voz</b><small>Diga "gastei 45 no mercado" ou "recebi 1.500 de salário"</small></div></div><div class="ap-mic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#0b2318" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/></svg></div><b class="ap-tf">Toque e fale</b><small class="ap-pd">⌨ Prefiro digitar</small></section>
+          <section class="ap-last"><div><b>Últimos lançamentos</b><small>Mercado (Pix) · − R$ 45,00 e mais 4</small></div><span>›</span></section>
+        </div>
+      </div>
+      <div class="ap-ajuda"><img src="https://dinn-zap.vercel.app/mascote/dinn-ajuda.webp" alt="" width="56" height="56"><b>AJUDA</b></div>
+    </main>
+  </div></div></div><div class="base"></div></div>
 </div></div></section>
 
 <section class="s7" id="planos"><div class="wrap">
@@ -569,9 +644,10 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 const FL=[[60,40],[30,55],[80,35],[20,70],[95,50],[40,30],[70,60]];
 $('#flow').innerHTML=FL.map(([a,b])=>`<i data-h="${a}" style="background:#059669"></i><i data-h="${b}" style="background:#f08a7a;margin-right:8px"></i>`).join('');
 const RP=[12,0,25,8,0,40,15,0,30,22,6,0,18,35,50,20,95,6,10,0,28,14];
-$('#rep').innerHTML=RP.map(v=>`<i data-h="${Math.max(v,3)}" style="background:linear-gradient(#34D399,#059669)"></i>`).join('');
+const repEl=$('#rep');if(repEl)repEl.innerHTML=RP.map(v=>`<i data-h="${Math.max(v,3)}" style="background:linear-gradient(#34D399,#059669)"></i>`).join('');
 const grow=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('i').forEach((c,i)=>setTimeout(()=>c.style.height=c.dataset.h+'%',RM?0:i*30));grow.unobserve(e.target)}}),{threshold:.3});
-grow.observe($('#flow'));grow.observe($('#rep'));
+grow.observe($('#flow'));if(repEl)grow.observe(repEl);
+const apw=$('#apwrap'),apx=$('#ap');if(apw){const fit=()=>{const k=apw.clientWidth/1180;apx.style.transform=`scale(${k})`;apw.style.height=720*k+'px'};const apRO=new ResizeObserver(fit);apRO.observe(apw);fit()}
 
 /* faixa de funcionalidades */
 const F=[['No computador','menu lateral e tela grande'],['No celular','direto no navegador'],['Lançar por voz','fale e pronto'],['Contas fixas','aviso no sino'],['Orçamento','limite por categoria'],['Metas','quanto guardar por mês'],['Dívidas e a receber','cobre pelo WhatsApp'],['Relatórios','qualquer período'],['Exportar CSV','sua planilha'],['Backup dos dados','nas configurações'],['Login com Google','entra em 1 toque']];
